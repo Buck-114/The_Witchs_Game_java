@@ -1,0 +1,18 @@
+# Build output
+out/
+out-race2/
+*.class
+
+# Runtime output / league data
+runs/
+
+# Backups
+*.bak
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
